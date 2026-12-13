@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A1 Click Studio - Professional wedding photography, pre-wedding shoots, event photography, cinematography and video editing in Bhuslard, Odisha.">
+  <meta name="keywords" content="A1 Click Studio, wedding photography, pre wedding photography, Odisha photographer, Bhuslard photography">
+  <meta name="theme-color" content="#101827">
+  <link rel="icon" type="image/jpeg" href="a1-click-studio-logo.jpeg">
+  <title>A1 Click Studio | Photography & Cinematography</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#101827;--blue:#2463eb;--gold:#e8bd68;--ink:#172033;--muted:#687386;--paper:#f7f8fb}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"DM Sans",sans-serif;color:var(--ink);background:#fff}
+    a{text-decoration:none;color:inherit}.container{width:min(1160px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid #e9edf4}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:-.7px;font-size:21px}
+    .brand-mark{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#f7d98f,#b57b25);color:#111827;border:3px solid #182033;font-weight:900}
+    .brand span:last-child{color:var(--blue)}nav{display:flex;gap:26px;align-items:center;font-size:14px;font-weight:600}nav a:hover{color:var(--blue)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 21px;border-radius:999px;background:var(--blue);color:#fff;font-weight:700;box-shadow:0 9px 24px #2463eb30;transition:.2s}
+    .btn:hover{transform:translateY(-2px);background:#174fc8}.btn-outline{background:transparent;border:1px solid #ffffff80;box-shadow:none}
+    .menu{display:none;background:none;border:0;font-size:27px}
+    .hero{background:linear-gradient(90deg,rgba(8,16,31,.88),rgba(8,16,31,.40)),url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2000&q=85') center/cover;min-height:650px;display:flex;align-items:center;color:white}
+    .hero-content{max-width:680px;padding:90px 0}.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:800}
+    h1,h2,.serif{font-family:"Playfair Display",serif}h1{font-size:clamp(43px,7vw,76px);line-height:1.05;margin:18px 0}
+    .hero p{font-size:18px;line-height:1.8;color:#e2e7ef;max-width:590px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+    section{padding:88px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 42px}.section-head h2{font-size:clamp(32px,4vw,46px);margin:10px 0}.section-head p{color:var(--muted);line-height:1.8}
+    .tag{font-size:11px;font-weight:800;letter-spacing:2.4px;color:var(--blue);text-transform:uppercase}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-photo{min-height:440px;border-radius:22px;background:url('https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=1100&q=85') center/cover;box-shadow:20px 20px 0 #eaf0ff}
+    .about-copy h2{font-size:42px;margin:12px 0}.about-copy p{color:var(--muted);line-height:1.9}.checks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:25px 0}.checks span{font-weight:700;font-size:14px}.checks span:before{content:"✓";color:var(--blue);margin-right:9px}
+    .services{background:var(--paper)}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.service{background:white;border:1px solid #edf0f5;border-radius:17px;padding:27px;transition:.2s}.service:hover{transform:translateY(-5px);box-shadow:0 15px 35px #14213b12}
+    .service-icon{width:48px;height:48px;border-radius:14px;background:#edf3ff;color:var(--blue);display:grid;place-items:center;font-size:23px}.service h3{margin:18px 0 8px}.service p{color:var(--muted);line-height:1.7;font-size:14px}
+    .gallery-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr;grid-template-rows:230px 230px;gap:14px}.gallery-grid img{width:100%;height:100%;object-fit:cover;border-radius:15px}.gallery-grid img:first-child{grid-row:span 2}
+    .packages{background:#101827;color:white}.packages .section-head p{color:#c0c8d5}.package-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.package{border:1px solid #ffffff25;border-radius:17px;padding:24px;background:#ffffff08}.package.featured{border-color:var(--gold);background:#ffffff12}.package h3{font-size:19px}.price{font-size:32px;font-weight:800;color:var(--gold);margin:15px 0}.package ul{padding-left:18px;color:#d3d9e3;line-height:1.9;font-size:13px;min-height:150px}.package .btn{width:100%;background:var(--gold);color:#172033;box-shadow:none}
+    .cta{background:linear-gradient(120deg,#edf3ff,#fff8e9);text-align:center}.cta h2{font-size:clamp(34px,5vw,52px);margin:12px 0}.cta p{color:var(--muted);line-height:1.8}
+    .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:35px}.contact-info{background:var(--navy);color:#fff;border-radius:20px;padding:34px}.contact-info p{color:#c5cedb;line-height:1.8}.contact-line{padding:15px 0;border-bottom:1px solid #ffffff20}.contact-line small{display:block;color:#9daabd;margin-bottom:5px}.contact-form{background:var(--paper);padding:30px;border-radius:20px}.contact-form input,.contact-form textarea{width:100%;padding:15px;border:1px solid #dce2eb;border-radius:10px;margin:8px 0 14px;font:inherit;background:white}.contact-form textarea{min-height:120px;resize:vertical}.contact-form label{font-size:13px;font-weight:700}
+    footer{background:#0a101c;color:#b8c1cf;padding:28px 0;font-size:13px}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.whatsapp{position:fixed;right:20px;bottom:20px;background:#20bd65;color:white;border-radius:999px;padding:14px 19px;font-weight:800;box-shadow:0 8px 25px #0003;z-index:30}
+    @media(max-width:850px){nav{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;padding:22px;flex-direction:column;box-shadow:0 12px 20px #0001}.nav.open nav{display:flex}.menu{display:block}.nav>.btn{display:none}.hero{min-height:590px}.about-grid,.contact-grid{grid-template-columns:1fr}.service-grid{grid-template-columns:repeat(2,1fr)}.package-grid{grid-template-columns:repeat(2,1fr)}.gallery-grid{grid-template-rows:180px 180px}}
+    @media(max-width:560px){section{padding:65px 0}.hero{min-height:560px}.hero-content{padding:70px 0}.hero p{font-size:16px}.service-grid,.package-grid{grid-template-columns:1fr}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:190px 150px 150px}.gallery-grid img:first-child{grid-row:span 2}.gallery-grid img:last-child{grid-column:span 2}.checks{grid-template-columns:1fr}.about-photo{min-height:320px}.contact-info,.contact-form{padding:24px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="container nav" id="nav">
+    <a class="brand" href="#home" aria-label="A1 Click Studio home"><img src="a1-click-studio-logo.jpeg" alt="A1 Click Studio logo" style="height:58px;width:58px;object-fit:contain;border-radius:50%;"><span>A1 <span>CLICK STUDIO</span></span></a>
+    <nav>
+      <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#packages">Packages</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn" href="#contact">Book Your Date</a>
+    <button class="menu" aria-label="Open menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="container"><div class="hero-content">
+      <div class="eyebrow">Photography • Cinematography • Memories</div>
+      <h1>Every Picture Tells Your Beautiful Story.</h1>
+      <p>We capture your most precious moments with creativity, care and cinematic style. Make every celebration a memory to cherish forever.</p>
+      <div class="hero-actions"><a class="btn" href="#contact">Book Your Date ↗</a><a class="btn btn-outline" href="#gallery">Explore Our Work</a></div>
+    </div></div>
+  </section>
+
+  <section id="about"><div class="container about-grid">
+    <div class="about-photo" role="img" aria-label="Wedding photography"></div>
+    <div class="about-copy"><div class="tag">About A1 Click Studio</div><h2>Turning Moments Into Memories</h2>
+      <p>Welcome to A1 Click Studio. We are here to capture the emotions, celebrations and little details that make your occasions special. From wedding stories to family celebrations, our focus is on creative photography and beautiful films.</p>
+      <div class="checks"><span>Professional Photography</span><span>Cinematic Videography</span><span>Creative Editing</span><span>Albums & Prints</span></div>
+      <a class="btn" href="#services">Discover Our Services</a>
+    </div>
+  </div></section>
+
+  <section class="services" id="services"><div class="container">
+    <div class="section-head"><div class="tag">What We Do</div><h2>Our Photography Services</h2><p>From the first frame to the final edit, we help preserve the moments that matter.</p></div>
+    <div class="service-grid">
+      <article class="service"><div class="service-icon">💍</div><h3>Wedding Photography</h3><p>Beautiful coverage of your wedding rituals, emotions and celebrations.</p></article>
+      <article class="service"><div class="service-icon">💕</div><h3>Pre & Post Wedding</h3><p>Creative couple portraits and cinematic memories before and after your wedding.</p></article>
+      <article class="service"><div class="service-icon">🎂</div><h3>Birthday Shoot</h3><p>Fun and colourful photography for birthdays and special celebrations.</p></article>
+      <article class="service"><div class="service-icon">👶</div><h3>Baby Shower & Baby Shoot</h3><p>Thoughtful photography for precious family milestones.</p></article>
+      <article class="service"><div class="service-icon">🎥</div><h3>Cinematography</h3><p>Story-led event films with creative camera work and cinematic editing.</p></article>
+      <article class="service"><div class="service-icon">🖥️</div><h3>Video Editing & Albums</h3><p>Professional video editing, wedding albums and photo prints.</p></article>
+    </div>
+  </div></section>
+
+  <section id="gallery"><div class="container">
+    <div class="section-head"><div class="tag">Selected Moments</div><h2>Our Gallery</h2><p>A glimpse of the celebrations and stories we love to capture. Replace these sample photos with your own studio work.</p></div>
+    <div class="gallery-grid">
+      <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1100&q=85" alt="Wedding couple celebration">
+      <img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=700&q=85" alt="Wedding portrait">
+      <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=700&q=85" alt="Wedding details">
+      <img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=700&q=85" alt="Wedding rings">
+      <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0e4a6?auto=format&fit=crop&w=700&q=85" alt="Wedding ceremony">
+    </div>
+  </div></section>
+
+  <section class="packages" id="packages"><div class="container">
+    <div class="section-head"><div class="tag">Wedding Collections</div><h2>Wedding Packages</h2><p>Choose a starting collection for your celebration. Final details and availability can be confirmed directly with our team.</p></div>
+    <div class="package-grid">
+      <article class="package"><h3>Classic</h3><div class="price">₹40,000</div><ul><li>1 Videographer</li><li>1 Photographer</li><li>Drone coverage</li><li>30-page normal box album</li></ul><a class="btn" href="#contact">Enquire Now</a></article>
+      <article class="package"><h3>Premium</h3><div class="price">₹60,000</div><ul><li>1 Photographer</li><li>1 Videographer</li><li>1 Cinematographer</li><li>Drone coverage</li><li>Pre-wedding photos</li><li>40-page box album</li></ul><a class="btn" href="#contact">Enquire Now</a></article>
+      <article class="package featured"><h3>Luxury</h3><div class="price">₹80,000</div><ul><li>1 Photographer</li><li>1 Videographer</li><li>1 Cinematographer</li><li>Drone coverage</li><li>Pre-wedding photo & video</li><li>50-page box album</li></ul><a class="btn" href="#contact">Enquire Now</a></article>
+      <article class="package"><h3>Signature</h3><div class="price">₹1,00,000</div><ul><li>2 Photographers</li><li>1 Videographer</li><li>1 Cinematographer</li><li>Drone coverage</li><li>Pre-wedding photo & video</li><li>Ring ceremony reels & video</li><li>Double 60-page box album</li></ul><a class="btn" href="#contact">Enquire Now</a></article>
+    </div>
+  </div></section>
+
+  <section class="cta"><div class="container"><div class="tag">Let's Create Something Beautiful</div><h2>Your Special Day Deserves<br>Special Memories.</h2><p>Tell us about your event and let’s plan your photography.</p><a class="btn" href="https://wa.me/919348549223?text=Hello%20A1%20Click%20Studio%2C%20I%20want%20to%20book%20a%20date.">Chat on WhatsApp</a></div></section>
+
+  <section id="contact"><div class="container">
+    <div class="section-head"><div class="tag">Get In Touch</div><h2>Book Your Date</h2><p>Have a wedding or event coming up? Contact A1 Click Studio for availability and details.</p></div>
+    <div class="contact-grid">
+      <div class="contact-info"><h2>Contact Details</h2><p>We would love to hear about your upcoming celebration.</p>
+        <div class="contact-line"><small>Call / WhatsApp</small><strong>9348549223</strong><br><strong>8144428959</strong></div>
+        <div class="contact-line"><small>Studio Location</small><strong>Bhuslard, Pipal Tree Samne</strong><br><span>Dedhgaon, Sindhekela, Balangir, Odisha – 767035</span></div>
+        <div class="contact-line"><small>Studio</small><strong>A1 Click Studio</strong></div>
+        <a class="btn" style="margin-top:20px" href="https://wa.me/919348549223">WhatsApp Us ↗</a>
+      </div>
+      <form class="contact-form" onsubmit="sendWhatsApp(event)">
+        <label>Your Name</label><input id="name" required placeholder="Enter your name">
+        <label>Phone Number</label><input id="phone" required type="tel" placeholder="Enter your phone number">
+        <label>Event Type</label><input id="event" placeholder="Wedding / Pre Wedding / Birthday">
+        <label>Event Date & Message</label><textarea id="message" placeholder="Tell us your event date and requirements"></textarea>
+        <button class="btn" type="submit" style="border:0;cursor:pointer;width:100%">Send Enquiry on WhatsApp ↗</button>
+      </form>
+    </div>
+  </div></section>
+</main>
+<footer><div class="container footer-row"><span>© <span id="year"></span> A1 Click Studio. All rights reserved.</span><span>Photography • Videography • Editing</span></div></footer>
+<a class="whatsapp" href="https://wa.me/919348549223" aria-label="Chat on WhatsApp">WhatsApp</a>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  function sendWhatsApp(e){
+    e.preventDefault();
+    const name=document.getElementById('name').value;
+    const phone=document.getElementById('phone').value;
+    const event=document.getElementById('event').value;
+    const message=document.getElementById('message').value;
+    const text=`Hello A1 Click Studio!%0AName: ${encodeURIComponent(name)}%0APhone: ${encodeURIComponent(phone)}%0AEvent: ${encodeURIComponent(event)}%0ADetails: ${encodeURIComponent(message)}`;
+    window.open(`https://wa.me/919348549223?text=${text}`,'_blank');
+  }
+</script>
+</body>
+</html>
